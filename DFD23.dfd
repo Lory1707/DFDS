@@ -1,0 +1,45 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+11
+salarioBase
+5
+1
+6
+venta1
+5
+1
+6
+venta2
+5
+1
+6
+venta3
+6
+3
+11
+totalVentas
+24
+venta1 + venta2 + venta3
+14
+comisionVentas
+18
+totalVentas * 0.10
+9
+totalPago
+28
+salarioBase + comisionVentas
+4
+1
+34
+'La comisión es: ', comisionVentas
+4
+1
+36
+'El total a recibir es: ', totalPago
+1

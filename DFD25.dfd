@@ -1,0 +1,45 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+7
+sueldo1
+5
+1
+7
+sueldo2
+5
+1
+7
+sueldo3
+6
+3
+12
+nuevoSueldo1
+24
+sueldo1 + sueldo1 * 0.10
+12
+nuevoSueldo2
+24
+sueldo2 + sueldo2 * 0.12
+12
+nuevoSueldo3
+24
+sueldo3 + sueldo3 * 0.15
+4
+1
+32
+'Nuevo sueldo 1: ', nuevoSueldo1
+4
+1
+32
+'Nuevo sueldo 2: ', nuevoSueldo2
+4
+1
+32
+'Nuevo sueldo 3: ', nuevoSueldo3
+1

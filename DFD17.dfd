@@ -1,0 +1,79 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+12
+radioCirculo
+6
+1
+11
+areaCirculo
+36
+3.1416 * radioCirculo * radioCirculo
+5
+1
+8
+semiejeA
+5
+1
+8
+semiejeB
+6
+1
+10
+areaElipse
+28
+3.1416 * semiejeA * semiejeB
+5
+1
+9
+baseMayor
+5
+1
+9
+baseMenor
+5
+1
+14
+alturaTrapecio
+6
+1
+12
+areaTrapecio
+44
+(baseMayor + baseMenor) * alturaTrapecio / 2
+5
+1
+13
+diagonalMayor
+5
+1
+13
+diagonalMenor
+6
+1
+9
+areaRombo
+35
+(diagonalMayor * diagonalMenor) / 2
+4
+1
+40
+'El area de un circulo es ', areaCirculo
+4
+1
+39
+'El area de una elipse es ', areaElipse
+4
+1
+42
+'El area de un trapecio es ', areaTrapecio
+4
+1
+36
+'El area de un rombo es ', areaRombo
+1

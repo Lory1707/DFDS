@@ -1,0 +1,25 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+15
+horasTrabajadas
+5
+1
+11
+pagoPorHora
+6
+1
+13
+sueldoSemanal
+29
+horasTrabajadas * pagoPorHora
+4
+1
+39
+'El sueldo semanal es: ', sueldoSemanal
+1

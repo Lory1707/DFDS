@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+14
+baseRectangulo
+5
+1
+16
+alturaRectangulo
+6
+2
+14
+areaRectangulo
+33
+baseRectangulo * alturaRectangulo
+19
+perimetroRectangulo
+39
+2 * (baseRectangulo + alturaRectangulo)
+4
+1
+44
+'El area del rectangulo es ', areaRectangulo
+4
+1
+54
+'El perimetro del rectangulo es ', perimetroRectangulo
+1

@@ -1,0 +1,101 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+17
+examenMatematicas
+5
+1
+16
+tareaMatematica1
+5
+1
+16
+tareaMatematica2
+5
+1
+16
+tareaMatematica3
+6
+2
+19
+promedioMatematicas
+60
+(tareaMatematica1 + tareaMatematica2 + tareaMatematica3) / 3
+20
+notaFinalMatematicas
+53
+examenMatematicas * 0.90 + promedioMatematicas * 0.10
+5
+1
+12
+examenFisica
+5
+1
+12
+tareaFisica1
+5
+1
+12
+tareaFisica2
+6
+2
+14
+promedioFisica
+33
+(tareaFisica1 + tareaFisica2) / 2
+15
+notaFinalFisica
+43
+examenFisica * 0.80 + promedioFisica * 0.20
+5
+1
+13
+examenQuimica
+5
+1
+13
+tareaQuimica1
+5
+1
+13
+tareaQuimica2
+5
+1
+13
+tareaQuimica3
+6
+3
+15
+promedioQuimica
+51
+(tareaQuimica1 + tareaQuimica2 + tareaQuimica3) / 3
+16
+notaFinalQuimica
+45
+examenQuimica * 0.85 + promedioQuimica * 0.15
+15
+promedioGeneral
+63
+(notaFinalMatematicas + notaFinalFisica + notaFinalQuimica) / 3
+4
+1
+49
+'Promedio de matematicas: ', notaFinalMatematicas
+4
+1
+39
+'Promedio de fisica: ', notaFinalFisica
+4
+1
+41
+'Promedio de quimica: ', notaFinalQuimica
+4
+1
+37
+'Promedio general: ', promedioGeneral
+1

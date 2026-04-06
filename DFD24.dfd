@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+11
+billetes100
+5
+1
+10
+billetes50
+5
+1
+10
+billetes20
+5
+1
+10
+billetes10
+5
+1
+9
+billetes5
+5
+1
+9
+billetes1
+6
+1
+12
+totalDolares
+74
+billetes100*100 + billetes50*50 + billetes20*20 + billetes10*10 + billetes
+4
+1
+40
+'El total en dolares es: ', totalDolares
+1

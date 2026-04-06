@@ -1,0 +1,21 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+13
+salarioActual
+6
+1
+17
+salarioConAumento
+36
+salarioActual + salarioActual * 0.25
+4
+1
+50
+'El incremento salarial es de ', salarioConAumento
+1

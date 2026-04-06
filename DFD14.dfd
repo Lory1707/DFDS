@@ -1,0 +1,21 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+13
+costoProducto
+6
+1
+11
+precioVenta
+36
+costoProducto + costoProducto * 0.30
+4
+1
+40
+'El 30% de ganancia es de ', precioVenta
+1

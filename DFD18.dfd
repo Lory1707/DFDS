@@ -1,0 +1,25 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+9
+catetoUno
+5
+1
+9
+catetoDos
+6
+1
+10
+hipotenusa
+53
+(catetoUno * catetoUno + catetoDos * catetoDos) ^ 0.5
+4
+1
+63
+'El calculo de la hipotenusa dados los catetos es ', hipotenusa
+1

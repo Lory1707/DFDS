@@ -1,0 +1,51 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+7
+precio1
+5
+1
+7
+precio2
+5
+1
+7
+precio3
+6
+3
+12
+totalPrecios
+27
+precio1 + precio2 + precio3
+11
+porcentaje1
+30
+(precio1 / totalPrecios) * 100
+11
+porcentaje2
+30
+(precio2 / totalPrecios) * 100
+6
+1
+11
+porcentaje3
+30
+(precio3 / totalPrecios) * 100
+4
+1
+29
+'Porcentaje 1: ', porcentaje1
+4
+1
+29
+'Porcentaje 2: ', porcentaje2
+4
+1
+29
+'Porcentaje 3: ', porcentaje3
+1

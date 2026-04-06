@@ -1,0 +1,25 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+6
+precio
+6
+2
+4
+IVA 
+13
+precio * 0.13
+11
+precioFinal
+12
+precio + IVA
+4
+1
+37
+'El precio con IVA es: ', precioFinal
+1

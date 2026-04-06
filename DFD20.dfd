@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+8
+diaLunes
+5
+1
+12
+diaMiercoles
+5
+1
+10
+diaViernes
+6
+1
+15
+promedioSemanal
+42
+(diaLunes + diaMiercoles + diaViernes) / 3
+4
+1
+43
+'El promedio semanal es: ', promedioSemanal
+1

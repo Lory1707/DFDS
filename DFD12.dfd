@@ -1,0 +1,37 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+13
+cantidadNinos
+5
+1
+13
+cantidadNinas
+6
+3
+13
+totalPersonas
+29
+cantidadNinos + cantidadNinas
+15
+porcentajeNinos
+35
+cantidadNinos * 100 / totalPersonas
+15
+porcentajeNinas
+35
+cantidadNinas * 100 / totalPersonas
+4
+1
+45
+'El porcentaje de niños es ', porcentajeNinos
+4
+1
+45
+'El porcentaje de niñas es ', porcentajeNinas
+1

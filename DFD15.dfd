@@ -1,0 +1,21 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+11
+totalCompra
+6
+1
+17
+totalConDescuento
+32
+totalCompra - totalCompra * 0.15
+4
+1
+48
+'El descuento del 15% es de ', totalConDescuento
+1

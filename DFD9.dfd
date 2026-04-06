@@ -1,0 +1,21 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+14
+tempFahrenheit
+6
+1
+11
+tempCelsius
+29
+(tempFahrenheit - 32) * 5 / 9
+4
+1
+44
+'La temperatura en Celsius es ', tempCelsius
+1
